@@ -1,0 +1,14 @@
+:root {
+  --bg-abyssal: #040D1C;
+  --bg-midnight: #051329;
+  --bg-cobalt-dark: #0B2854;
+  --bg-petroleum: #0E4A7A;
+  --bg-petroleum-alt: #123C69;
+  --bg-card: rgba(11, 31, 58, 0.80);
+  --bg-card-hover: rgba(14, 42, 78, 0.90);
+  --border-sky-subtle: rgba(56, 189, 248, 0.20);
+  --border-sky-hover: rgba(56, 189, 248, 0.50);
+  --text-main: #F1F5F9;
+  --text-muted: #94A3B8;
+  --text-accent: #BAE6FD;
+}
